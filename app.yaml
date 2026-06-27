@@ -1,0 +1,7 @@
+name: gesture_recognition_1
+description: ""
+ports: []
+bricks:
+- arduino:motion_detection:
+    model: updown-wave-motion-detection
+icon: 😀
